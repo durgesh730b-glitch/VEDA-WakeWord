@@ -18,6 +18,10 @@ kotlin:
 dependencies:
 - com.microsoft.onnxruntime:onnxruntime-android:1.17.1
 - org.jetbrains.kotlin:kotlin-stdlib:2.4.20
+
+original_names:
+- ai.onnxruntime
+- ai.onnxruntime.providers
 #- example.jar                 # Local JAR or AAR file stored in "deps" directory
 #- com.example:foo-bar:1.2.3   # Coordinate of some remote Maven artifact
 
