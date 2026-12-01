@@ -51,4 +51,3 @@ assets:
 # <groupId>:<artifactId>, or file names in the "deps" directory.
 #libraries:
 #  com.example:foo-bar: provided
-- com.microsoft.onnxruntime:onnxruntime-android:1.17.1
