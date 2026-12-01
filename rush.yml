@@ -29,6 +29,12 @@ dependencies:
 # Assets that your extension needs. Every asset file must be stored in the assets
 # directory as well as declared here. Assets can be of any type.
 #assets:
+assets:
+- alexa_v0.1.onnx
+- embedding_model.onnx
+- hey_jarvis_v0.1.onnx
+- hey_mycroft_v0.1.onnx
+- melspectrogram.onnx
 #- data.json
 
 # Homepage of your extension. This may be the announcement thread on community 
@@ -45,3 +51,4 @@ dependencies:
 # <groupId>:<artifactId>, or file names in the "deps" directory.
 #libraries:
 #  com.example:foo-bar: provided
+- com.microsoft.onnxruntime:onnxruntime-android:1.17.1
